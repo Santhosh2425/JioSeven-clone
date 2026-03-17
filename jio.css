@@ -1,0 +1,519 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(245, 245, 245) ;
+    
+}
+#parent{
+    height: 70px;
+    width: 100%;
+    background-color: rgb(245, 245, 245);
+    display: flex;
+    position: relative;
+    position: fixed;
+
+
+    
+}
+#parent>#logo{
+    position: absolute;
+    height:130px;
+    width: 130px;
+    left: 5px;
+    top:-30px
+    
+    
+}
+#parent>#ul{
+   display: flex;
+   
+   
+
+}
+
+
+#parent>#ul>input{
+   height: 40px;
+   width: 600px;
+   border: 1px solid white;
+   border-radius: 30px ;
+   position: absolute;
+   left: 450px;
+   top: 20px;
+
+
+}
+
+
+#parent>#ul>a>#music{
+    color:black;
+    position: absolute;
+    left: 160px;
+    top: 30px;
+     cursor: pointer;
+     font-size: smaller;
+    
+
+    
+}
+#parent>#ul>a>#music:hover{
+    color: gray;
+}
+
+
+#parent>#ul>a>#music2{
+    color: black;
+    position: absolute;
+    left:220px;
+    top: 30px;
+     cursor: pointer;
+     font-size: smaller;
+      
+    
+}
+#parent>#ul>a>#music2:hover{
+    color: gray;
+}
+#parent>#ul>a>#music3{
+    color: #121212;
+
+    position: absolute;
+    left: 300px;
+    top: 30px;
+     cursor: pointer;
+     font-size: smaller;
+       
+    
+}
+#parent>#ul>a>#music3:hover{
+    color: gray;
+}
+#parent>#ul>#music4{
+    
+    position: absolute;
+    left: 730px;
+    top: 30px;
+    color: gray;
+    
+     cursor: pointer;
+     font-size: smaller;
+     
+    
+}
+
+#parent>#ul>#drop{
+    position: absolute;
+    left: 1190px;
+    top: 30px;
+    
+     cursor: pointer;
+     font-size: smaller;
+
+}
+#parent>#ul>#drop:hover{
+    color: gray;
+}
+
+
+
+
+
+
+
+#parent>#ul>#music5{
+    
+    position: absolute;
+    left: 1340px;
+    top: 30px;
+   
+    cursor: pointer;
+    font-size: smaller;
+    
+     
+    
+}
+#parent>#ul>#music5:hover{
+    color: gray;
+}
+#parent>#ul>#music6{
+    
+    position: absolute;
+    left: 1400px;
+    top: 30px;
+    
+     cursor: pointer;
+     font-size: smaller;
+    
+     
+    
+}
+#parent>#ul>#music6:hover{
+    color: gray;
+}
+#controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  height: 95px;
+  width: 100%;
+  position: absolute;
+  top: 645px;
+  position: fixed;
+  
+}
+
+#controls>i {
+  font-size: 28px;
+  color: #333;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#controls>i:hover {
+  color: #26b959; 
+  transform: scale(1.2);
+}
+#controls>#vol{
+    position: absolute;
+    left: 1250px;
+    display: flex;
+    justify-content: space-evenly;
+    width: 300px;
+
+}
+#controls>#base{
+    height: 50px;
+    width: 50px;
+    position: absolute; 
+    left: 20px;
+}
+#controls>#name{
+    position: absolute;
+    left: 100px;
+    
+}
+#controls>#name2{
+    position: absolute;
+    left: 100px;
+    top: 60px;
+    
+    
+}
+#package{
+    position: relative;
+    
+    height: 60px;
+    width: 100%;
+    position: fixed;
+    top: 590px;
+    color:white;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    
+
+    background-color: #1e2f31;
+  border-bottom: 5px solid #04b4a5;
+
+
+}
+
+#if{
+    position: absolute;
+    top: 100px;
+    position: fixed;
+
+    height: 490px;
+    width: 200px;
+}
+
+#so{
+    height: 1100px;
+    width: 1200px;
+    font-size: 100PX;
+    display: flex;  
+    justify-content: space-evenly;
+    position: absolute;
+    top: 200px;
+    left: 250px;
+   
+}
+#so>#sp{
+    height: 150px;
+    width: 150px;
+    background-color: #191b1b;
+    background-attachment: scroll;
+    
+    background-position: bottom;
+    background-size: 150px;
+
+    
+}
+#so>#sp>a>img{
+    height: 150px;
+    width: 150px;
+
+   
+     cursor: pointer;
+     
+}
+#so1>#sp1>a>img{
+    height: 150px;
+    width: 150px;
+
+   
+     cursor: pointer;
+     
+}
+#so2>#sp2>a>img{
+    height: 150px;
+    width: 150px;
+
+   
+     cursor: pointer;
+     
+}
+
+
+
+
+
+
+
+
+
+
+#so>#sp>a>img:hover{
+    height: 109%;
+    box-shadow: 1px 2px 10px 1px black;
+}
+#so1>#sp1>a>img:hover{
+     height: 109%;
+    box-shadow: 1px 2px 10px 1px black;
+}
+#so2>#sp2>a>img:hover{
+     height: 109%;
+    box-shadow: 1px 2px 10px 1px black;
+}
+
+#so>#sp>p{
+    font-size: 9px;
+   bottom: 30px;
+   text-align: center;
+    
+    cursor: pointer;
+    
+
+    
+}
+#so1>#sp1>p{
+    font-size: 9px;
+ 
+    text-align: center;
+   
+    cursor: pointer;
+   
+
+    
+}
+#so1{
+    height: 1200px;
+    width: 1200px;
+    font-size: 100PX;
+    display: flex;  
+    justify-content: space-evenly;
+    position: absolute;
+   top: 250px;
+   
+}
+#so1>#sp1{
+    height: 150px;
+    width: 150px;
+    background-color: #171717;
+     background-attachment: scroll;
+    
+    background-position: top right left bottom;
+    background-size: 150px;
+}
+#so2{
+    height: 1200px;
+    width: 1200px;
+    font-size: 100PX;
+    display: flex;  
+    justify-content: space-evenly;
+    position: absolute;
+    top: 500px;
+    
+   
+}
+#so2>#sp2>p{
+    font-size: 9px;
+   
+    text-align: center;
+    
+    cursor: pointer;
+    
+
+    
+}
+#so2>#sp2{
+    height: 150px;
+    width: 150px;
+    background-color: #121212;
+     background-attachment: scroll;
+   
+    background-position: top;
+    background-size: 150px;
+}
+#so3{
+   
+    width: 1200px;
+    font-size: 100PX;
+    display: flex;  
+    justify-content: space-evenly;
+    position: absolute;
+    top: 300px;
+    
+   
+}
+#so3>#sp3>p{
+    font-size: 20px;
+    margin-top: 160px;
+    text-align: center;
+    
+    cursor: pointer;
+    
+
+    
+}
+#recom{
+   
+    font-size: 20PX;
+   
+position: absolute;
+left: 250px;
+top: 950px;
+color: rgb(63, 62, 62);
+
+    
+    
+   
+}
+#so3>#sp3{
+    height: 150px;
+    width: 150px;
+    background-color: #00b3a4;
+     background-attachment: scroll;
+    
+    background-position: top right left bottom;
+    background-size: 150px;
+    border-radius: 90px;
+    cursor: pointer;
+}
+#so3>.b0{
+    background-image: url(https://c.saavncdn.com/artists/Sai_Abhyankkar_003_20250707122433_500x500.jpg);
+
+}
+#so3>.b1{
+    background-image: url(https://i.pinimg.com/originals/f9/5f/96/f95f9612afc7ce81680a7ebf681f36d9.jpg);
+
+}
+#so3>.b2{
+    background-image: url(https://alchetron.com/cdn/a-r-rahman-30c3c893-376f-4276-a7c7-219e603e060-resize-750.jpeg);
+
+}
+#so3>.b3{
+    background-image: url(https://dev-resws.hungamatech.com/featured_content/1f3c3dd073f616966e2965170bf160c8_500x500.jpg);
+
+}
+#so3>.b4{
+    background-image: url(https://wallpapers.com/images/hd/yuvan-shankar-raja-greyscale-photograph-isa8rssixwhhdt0r.jpg);
+
+}
+#so3>.b5{
+    background-image: url(https://tse3.mm.bing.net/th/id/OIP.J_tjMWm8xVnAkPbWjBMAZQHaLG?rs=1&pid=ImgDetMain&o=7&rm=3);
+
+}
+
+#text{
+    position: absolute;
+    
+}
+#text>h5{
+    width: 300px;
+    position: absolute;
+    left: 250px;
+    top: 120px;
+    
+    color: rgb(73, 72, 72);
+
+}
+#text>h4{
+    width: 300px;
+    position: absolute;
+    left: 250px;
+    top: 420px;
+     
+    color: rgb(73, 72, 72);
+
+}
+ #containerfooter {
+    position: absolute;
+    top: 1300px;
+    left: 200px;
+    width: 1305px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background-color: rgb(245, 245, 245);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      
+    }
+    .column {
+      width: 16%;
+      min-width: 180px;
+      
+    }
+    .column h3 {
+      font-size: 16px;
+      font-weight: bold;
+      margin-bottom: 10px;
+     
+    }
+    .column div {
+      margin: 4px 0;
+      font-size: 14px;
+      color:gray;
+      cursor: pointer;
+     
+    }
+    #follow{
+        display: flex;
+        position: absolute;
+         position: absolute;
+    top: 1700px;
+    left: 1200px;
+    
+    
+    }
+    #lasticons{
+        display: flex;
+        gap: 20px;
+        
+    }
+    
+
+
+
+
